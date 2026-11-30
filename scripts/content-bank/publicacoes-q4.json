@@ -1,5 +1,13 @@
 [
   {
+    "data": "2026-11-30",
+    "formato": "Carrossel (fallback do Reel — vídeo do dia ausente em scheduled/2026-11-30/)",
+    "tema": "Balanço da Black Friday: como medir quantos leads viraram venda (conta de exemplo)",
+    "postId": "18121219736103420",
+    "observacao": "Calendário editorial Q4 2026 (Semana 8, Ciclo Pós-Black Friday, etapa Meio). Formato do dia era Reel, mas scheduled/2026-11-30/video.mp4 não existia — aplicado o fallback previsto no CLAUDE.md: carrossel do mesmo tema (5 slides: capa + 3 interiores + CTA), 4:5, renderizado localmente com render_authority_carousel.js (Playwright + authority-carousel-template.html, checagem automática OK após 1 ajuste de texto no slide 3). Conteúdo: metodologia de 3 passos pra medir conversão de leads em vendas (juntar números, montar funil, calcular taxa e agir no tempo de resposta/follow-up), com conta de exemplo fictícia (100 leads → 62 respondidos → 28 reuniões → 9 vendas = 9%), selo EXEMPLO visível em todos os slides (campo 'tag' propagado pelo masthead) — nenhum dado real de cliente, nenhuma estatística de mercado inventada (números só ilustrativos, claramente rotulados), sem promessa de resultado específico, sem escassez de vagas, sem rosto/pessoa real. Ilustrações variadas sem repetição: lupa (capa), checklist, gráfico de barras real (funil), escada, avião (CTA). Não precisou de WebSearch (metodologia/processo, não dado de mercado). CTA 'CHAMA NO DIRECT →' no último slide; legenda com gancho + corpo entregando os 3 passos + CTA padrão do Direct ('...sobre como medir a conversão da sua Black Friday'); conferência de nexo feita (legenda bate com as artes). Revisão visual de cada slide via Read antes de publicar: português correto, legível, nada cortado, hierarquia clara, paleta azul-marinho/creme/dourado com alternância automática de tom, wordmark davidaraujogestor visível, contador N/05 e linha divisória dourada visíveis nos interiores/CTA. Checagem anti-duplicidade feita via publicacoes-q4.json (sem registro prévio pra 2026-11-30). Publicação sem erros/retries.",
+    "fonte_imagem": "fallback local (Playwright/render_authority_carousel.js) — Nano Banana não foi usado neste dia (fluxo deste carrossel não depende do Higgsfield)"
+  },
+  {
     "data": "2026-11-28",
     "formato": "Stories",
     "tema": "Pós-Black Friday: como organizar os leads que chegaram",
