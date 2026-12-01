@@ -1,5 +1,13 @@
 [
   {
+    "data": "2026-12-01",
+    "formato": "Stories",
+    "tema": "Enquete: a conversão da sua Black Friday foi boa? Sim / Não / Não sei medir",
+    "postId": "18100632260109285",
+    "observacao": "Calendário editorial Q4 2026 (Semana 8, Ciclo Pós-Black Friday, etapa Meio). Formato do dia era Stories, tema Enquete. 1 imagem 1080x1920 (slide único 'capa', tag 'ENQUETE', illus 'grafico' — combina com o tema de medir conversão), renderizada localmente com render_authority_carousel.js --story (Playwright + authority-carousel-template.html, tom escuro, checagem automática OK de primeira). Conteúdo: pergunta do calendário ('A conversão da sua Black Friday foi boa?') com as 3 opções do calendário letradas (A) Sim, B) Não, C) Não sei medir — formato de enquete conforme regra do CLAUDE.md (API não publica sticker de enquete nativo, então a arte mostra pergunta + opções com letras). Nenhum número/estatística/resultado específico inventado, sem conta de exemplo (não há cifra sendo citada), sem rosto/pessoa real, sem prova social de cliente, sem promessa de resultado específico, sem escassez de vagas; não precisou de WebSearch (enquete do calendário fixo, não depende de dado de mercado). CTA do Direct embutido na própria arte, pedindo pra responder com a letra ('Me chama no Direct com a sua letra e vamos bater um papo sobre como medir a conversão da sua Black Friday.') — Stories não têm legenda na API, publicado só com --story, sem --caption. Revisão visual feita via Read antes de publicar: português correto, legível, nada cortado, pergunta + 3 opções + CTA visíveis e claros, ilustração de gráfico combinando com o tema de conversão/medição, wordmark davidaraujogestor visível, paleta azul-marinho/dourado/creme, dimensões 1080x1920 confirmadas. Checagem anti-duplicidade feita via publicacoes-q4.json (sem registro prévio pra 2026-12-01). Publicação sem erros/retries.",
+    "fonte_imagem": "fallback local (Playwright/render_authority_carousel.js) — fluxo padrão de Stories do calendário Q4, não usa Nano Banana/Higgsfield"
+  },
+  {
     "data": "2026-11-30",
     "formato": "Carrossel (fallback do Reel — vídeo do dia ausente em scheduled/2026-11-30/)",
     "tema": "Balanço da Black Friday: como medir quantos leads viraram venda (conta de exemplo)",
